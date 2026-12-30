@@ -1,0 +1,2 @@
+# Connect
+Prefer existing private API; no cloud fallback. Resolve tenant and owner authorized brand/provider. Use computer-use on private authorized Surface browser only when API lacks onboarding. Navigate, identify correct account and least privilege. Stop for owner sign-in, MFA, grant or ambiguous account; never export session credentials. Verify exact integration ID and platform by GET. Store mapping through trusted tenant registry. A permissioned user must authorize new connections. Connection status alone is not publishing readiness.

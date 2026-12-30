@@ -1,0 +1,2 @@
+# Review
+Present one preview of the complete campaign (four weeks, 12 posts if appropriate) with visible brand, channels, dates, content, media, destinations and zero-spend scope. Obtain authenticated owner/client approval binding the exact manifest digest, identity, permitted integration IDs, allowed time window and expiry. Sponsor/regulated-claim approval where required. Never accept agent-supplied approval booleans as authority. Any change invalidates affected approval; revoke/pause before execution. No bypass when policy/authority service unavailable.
