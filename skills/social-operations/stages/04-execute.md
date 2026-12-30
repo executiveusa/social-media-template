@@ -1,0 +1,2 @@
+# Execute
+HOLD until independent review and live single-draft proof. Only approved exact mission may reach existing Social Drops scheduler → private Postiz. Explicit tenant/channel binding, private endpoint, actual approval lookup and atomic idempotency reservation before mutation. If request outcome uncertain, reconcile by provider ID/list before retries, never blindly resubmit. Save native provider receipt + timestamp + manifest digest + outcome. No browser publication bypass, bulk auth, spending or broad token. Do not claim scheduled/published from HTTP alone.

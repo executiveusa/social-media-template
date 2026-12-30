@@ -8,7 +8,7 @@
     "walk-test":"node scripts/walk-test.mjs",
     "self-test":"node scripts/self-test.mjs",
     "strategy-test":"node scripts/strategy-test.mjs",
-    "verify":"node scripts/walk-test.mjs && node scripts/self-test.mjs && node scripts/strategy-test.mjs && node scripts/verify.mjs",
+    "verify":"node scripts/walk-test.mjs && node scripts/self-test.mjs && node scripts/strategy-test.mjs && node scripts/postiz-hardening-test.mjs && node scripts/verify.mjs",
     "cli":"node bin/social-drop.mjs"
   },
   "engines":{"node":">=20"}
